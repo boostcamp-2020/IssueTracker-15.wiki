@@ -1,15 +1,6 @@
-### [그라운드 룰](https://github.com/boostcamp-2020/IssueTracker-15/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+## 안녕하세요👋 15조 오합지존팀 입니다.  
 
-### [WEB 기술 스택](https://github.com/boostcamp-2020/IssueTracker-15/wiki/Web-%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-
-### [IOS 기술 스택](https://github.com/boostcamp-2020/IssueTracker-15/wiki/iOS-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
-
-### [DB 스키마](https://github.com/boostcamp-2020/IssueTracker-15/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)
-
-### 스프린트 계획 회의
-[1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
-
-### 📅 데일리 스크럼
+## 📅 데일리 스크럼
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
@@ -17,3 +8,9 @@
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
  
+## 👨‍👨‍👧‍👧팀원  
+- [J002 강근우](https://github.com/moaikang)  
+- [J071 문혜라](https://github.com/maong0927)  
+- [J092 박진용](https://github.com/namda-on)  
+- [S011 김신우](https://github.com/SHIVVVPP)  
+- [S035 유시형](https://github.com/sihyungyou)  
