@@ -9,11 +9,11 @@
 ### 스프린트 계획 회의
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)
 
-### 데일리 스크럼
+### 📅 데일리 스크럼
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       | [26](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday01%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [27](https://github.com/boostcamp-2020/IssueTracker-3/wiki/%5Bday02%5D-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28]() | [29]() | [30]() | [31]() |
+|       |       | [27](https://github.com/boostcamp-2020/IssueTracker-15/wiki/201027-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28]() | [29]() | [30]() | [31]() |
 | [1]() | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | [7]()  |
 | [8]() | [9]()  | [10]() | [11]() | [12]() |        |        |
  
