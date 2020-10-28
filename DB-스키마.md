@@ -2,7 +2,7 @@
 
 ### 스키마 
 
-![](https://user-images.githubusercontent.com/60877502/97391156-e1edb800-1921-11eb-9c73-5df31337024d.png)
+![](https://user-images.githubusercontent.com/60877502/97474691-b86b7580-198f-11eb-870c-06642a00a3c9.png)
 
 ### Discussion  
 issue가 작성자, assignees 정보를 포함하는가?   
