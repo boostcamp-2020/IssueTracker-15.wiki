@@ -9,6 +9,8 @@
 
 [DB 스키마](https://github.com/boostcamp-2020/IssueTracker-15/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)  
 
+[API Docs](https://www.notion.so/91c05a0aabbb4e53bd163c58f7c423a0?v=e96c1bef497f4c30aee8cf05b625234f)
+
 ## 🏃 스프린트 계획회의  
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)  
 
