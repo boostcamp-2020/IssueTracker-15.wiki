@@ -5,7 +5,7 @@
 
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
-|       |       | [27](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201027-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28]() | [29]() | [30]() | 31 |
+|       |       | [27](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201027-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201028-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29]() | [30]() | 31 |
 | 1 | [2]()  | [3]()  | [4]()  | [5]()  | [6]()  | 7  |
 | 8 | [9]()  | [10]() | [11]() | [12]() |        |        |
  
