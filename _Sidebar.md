@@ -7,7 +7,7 @@
 
 [iOS 기술스택](https://github.com/boostcamp-2020/IssueTracker-15/wiki/iOS-%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)  
 
-[DB 스키마](https://github.com/boostcamp-2020/IssueTracker-15/wiki/database-%EC%8A%A4%ED%82%A4%EB%A7%88)  
+[DB 스키마](https://github.com/boostcamp-2020/IssueTracker-15/wiki/DB-%EC%8A%A4%ED%82%A4%EB%A7%88)  
 
 [API Docs](https://www.notion.so/91c05a0aabbb4e53bd163c58f7c423a0?v=e96c1bef497f4c30aee8cf05b625234f)
 
