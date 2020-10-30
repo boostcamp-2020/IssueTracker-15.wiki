@@ -63,14 +63,14 @@
     - 음... LastUpdated 시간을 받아놓고 사용하면 효율적으로 할 수 있지 않을까요? 아!! 종종 어떤 서비스에서 refresh가 너무 많아지면 잠시 후에 새로고침 해달라는 식으로 하지 않나요? LastUpdate가 1분 이내면 캐시를 재사용하고 1분이 넘으면... 
 
 - 아키텍처 패턴
-    - MVC
+    - MVC  
         - 저희는 MVC에서 객체 역할을 잘 분리하면 VIP나 VIPER와 비슷한 구조가 되는 걸 목표로 하고 있습니다
         - :+1: 
-<img src = "https://lh3.googleusercontent.com/proxy/MAcDPvueyG1Hxlbg2AqXCL9js70A1tvgoY4y5u9tvTWMSFuLXuo00TSPVFWg6rgvUJh-o7wda53MuDhgky91dJ3hEknYBAQRmQ"  height=200px>
-    - MVVM
-<img src = "https://wnstkdyu.github.io/2018/04/20/mvvmdesignpattern/mvvm.png" height="200px">
-- 이번에는 MVVM을 도전해보는 마음으로..! :thinking_face: 
-- 💯 
+        - <img src = "https://lh3.googleusercontent.com/proxy/MAcDPvueyG1Hxlbg2AqXCL9js70A1tvgoY4y5u9tvTWMSFuLXuo00TSPVFWg6rgvUJh-o7wda53MuDhgky91dJ3hEknYBAQRmQ"  height=200px>  
+    - MVVM  
+        - <img src = "https://wnstkdyu.github.io/2018/04/20/mvvmdesignpattern/mvvm.png" height="200px">  
+        - 이번에는 MVVM을 도전해보는 마음으로..! :thinking_face: 
+        - 💯 
 
 ### 🙌 갓우 갓시형님 저희꺼 코드리뷰 해주러 종종 놀러오세요
 -> 저희가 받아야할 거 같은데... :face_vomiting: 
@@ -111,5 +111,5 @@
     # 시스템 부팅시마다 적용시키려면 
     # ~/.bash_profile or ~/.zshrc 등의 파일에 위 명령어 삽입
     ```
-    ex) `~/.bash_profile`
+    ex) `~/.bash_profile`  
     ![image](https://user-images.githubusercontent.com/43347250/97669293-26668880-1ac7-11eb-928c-4b8466d6f794.png)
