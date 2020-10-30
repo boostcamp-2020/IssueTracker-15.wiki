@@ -19,6 +19,14 @@
 3주차  
 
 ## 📚 공부자료모음  
-[iOS](https://github.com/boostcamp-2020/IssueTracker-15/wiki/iOS-%EC%9E%90%EB%A3%8C-%EB%A7%81%ED%81%AC)
+[iOS](https://github.com/boostcamp-2020/IssueTracker-15/wiki/iOS-%EC%9E%90%EB%A3%8C-%EB%A7%81%ED%81%AC)  
+
 ## 🧶 피어세션  
-[1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
+[1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)  
+2주차  
+3주차  
+
+## 💭팀 회고  
+1주차  
+2주차  
+3주차
