@@ -1,15 +1,15 @@
 # 1주차 피어세션 8그룹
 
-- 작성일 : 2020. 10. 31.
-- 참여자
-[15조][group15]: 김신우, 유시형, 문혜라, 박진용, 강근우
-[16조][group16]: 시경덕, 양아림, 김석중, 홍경표, 최철웅
+- 작성일 : 20201031
+- 참여자  
+[15조][group15]: 김신우, 유시형, 문혜라, 박진용, 강근우  
+[16조][group16]: 시경덕, 양아림, 김석중, 홍경표, 최철웅  
 
-[group15]: https://github.com/boostcamp-2020/IssueTracker-15
-[group16]: https://github.com/boostcamp-2020/IssueTracker-16
+[group15]: https://github.com/boostcamp-2020/IssueTracker-15  
+[group16]: https://github.com/boostcamp-2020/IssueTracker-16  
 
 ## 협업방식 공유
-- 프로젝트 초기 설정을 위해서 거의 대부분을 페어프로그래밍으로 진행*
+- 프로젝트 초기 설정을 위해서 거의 대부분을 페어프로그래밍으로 진행
 - 각자 기능 개발을 하고 PR을 올렸을 때 서로 세세하게 코드리뷰 진행
     - PR을 합치는 과정에서 발생한 충돌 같이 해결
 
