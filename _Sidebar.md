@@ -22,3 +22,4 @@
 
 ## 🧶 피어세션  
 1주차 피어세션
+[1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)
