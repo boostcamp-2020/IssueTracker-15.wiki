@@ -60,7 +60,7 @@
 
 - 문제점
 
-  UIPangestureRecognizer 를 추가시키면서 CollectionView의 상하 스크롤이 먹통이 되는 문제가 있었다.
+  UIPangestureRecognizer 를 추가시키면서 **CollectionView의 상하 스크롤이 먹통이 되는 문제**가 있었다.
 
   UIPangestureRecognizer를 통해 넘어오는 translation 값을 일일이 계산해 주어야 되기 때문에 불편하다..
 
