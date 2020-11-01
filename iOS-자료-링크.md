@@ -2,6 +2,7 @@
 
 ### [UICollectionViewCell Dynamic Height](https://corykim0829.github.io/ios/UICollectionViewCell-dynamic-height/#)
 
+<hr>
 ### IssueListCell 생성시 Swipe 동작 설정
 #### 시도 #1 : 각 부분( CheckBox, Main, Close, Delete )을 UIView로 나누고 Width에 Constraint를 변경시켜 작동
 - 방법
@@ -82,3 +83,4 @@ Drag 이벤트의 경우 `scrollViewWillEndDragging` 을 통해 paging 동작을
         return CGPoint(x: closeBoxGuideView.bounds.width + deleteBoxGuideView.bounds.width, y: 0)
     }
 ```
+<hr>
