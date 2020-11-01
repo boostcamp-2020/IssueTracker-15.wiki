@@ -2,10 +2,49 @@
 
 <hr>
 
+# UILabel의 Height에 따라 Font 크기 동적으로 변경시키기
 
-### IssueListCell 생성시 Swipe 동작 설정
 
-#### 시도 #1 : 각 부분( CheckBox, Main, Close, Delete )을 UIView로 나누고 Width에 Constraint를 변경시켜 작동
+
+```swift
+extension UILabel {
+    func autoResizeFontWithHeight() {
+        font = font.withSize(self.adjustedFontSizeWithHeight())
+    }
+    
+    func adjustedFontSizeWithHeight() -> CGFloat {
+        // attributes를 통해 현재 font를 기준으로 text를 표시하는데 필요한 Size(CGSize) 값을 받아온다.
+        guard let textSize = text?.size(withAttributes: [.font: font!]) else { return font.pointSize }
+        
+        // line 수에 따라 font의 크기가 달라질 수 있기 때문에
+        // 현재 Rect의 높이에 따른 비율을 구해
+        // 적용할 실제 font크기를 받아온다.
+        let numOfLines = numberOfLines > 0 ? CGFloat(numberOfLines) : 1
+        let scale = bounds.height / (textSize.height * numOfLines)
+        let actualFontSize = scale * font.pointSize
+        
+        return actualFontSize
+    }
+}
+```
+
+- 문제점 (주의사항) :
+
+  text에 "\n" 가 명시되어 있는 경우 `text?.size(withAttributes: [.font:font!])` 시
+
+  2줄에 해당하는 Size가 반환되기 때문에 "\n" 의 수 만큼 numberOfLine이 추가되는 효과를 가져
+
+  원하는 사이즈보다 더 작은 크기를 얻게 된다.
+
+- 해결방법?
+
+  text에 "\n" 의 수를 카운트하여 numOfLines의 값을 조정해야 한다.
+
+<hr>
+
+# IssueListCell 생성시 Swipe 동작 설정
+
+### 시도 #1 : 각 부분( CheckBox, Main, Close, Delete )을 UIView로 나누고 Width에 Constraint를 변경시켜 작동
 
 - 방법
   UIPanGestureRecognizer를 추가한다.
@@ -60,11 +99,11 @@
 
 - 문제점
 
-  UIPangestureRecognizer 를 추가시키면서 **CollectionView의 상하 스크롤이 먹통이 되는 문제**가 있었다.
+  UIPangestureRecognizer 를 추가시키면서 CollectionView의 상하 스크롤이 먹통이 되는 문제가 있었다.
 
   UIPangestureRecognizer를 통해 넘어오는 translation 값을 일일이 계산해 주어야 되기 때문에 불편하다..
 
-#### 시도 #2 : ScrollView를 바탕으로 Cell을 구현하고 UIScrollViewDelegate를 적용해 커스텀 페이징을 구현
+### 시도 #2 : ScrollView를 바탕으로 Cell을 구현하고 UIScrollViewDelegate를 적용해 커스텀 페이징을 구현
 
 - 방법
 
