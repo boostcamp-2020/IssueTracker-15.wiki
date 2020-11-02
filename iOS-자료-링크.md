@@ -201,8 +201,6 @@ class ConditionCellView: UITableViewCell {
         static let colorUnChecked = UIColor.link
     }
   
-  	...
-  
     func setChoosen(_ choose: Bool) {
         choosen = choose
         checkImage.image = choose ? Constant.imageChecked : Constant.imageUnchecked
@@ -236,7 +234,7 @@ class UserConditionCellView: ConditionCellView {
     @IBOutlet weak var userImageLabel: UIImageView!
     @IBOutlet weak var userNameLabel: UILabel!
     
-    // TODO: UserInfo
+    // TODO: UserInfoViewModel
     override func configure() {
         super.configure()
         // 임시
@@ -274,3 +272,4 @@ class MilestoneConditionCellView: ConditionCellView {
 }
 ```
 
+<hr>
