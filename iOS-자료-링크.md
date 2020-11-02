@@ -1,7 +1,9 @@
 ### [UICollectionViewCell Dynamic Height](https://corykim0829.github.io/ios/UICollectionViewCell-dynamic-height/#)
 
 <hr>
-# 2020-11-02
+
+#  2020-11-02
+
 
 # UILabel의 Height에 따라 Font 크기 동적으로 변경시키기
 
@@ -42,6 +44,7 @@ extension UILabel {
   text에 "\n" 의 수를 카운트하여 numOfLines의 값을 조정해야 한다.
 
 <hr>
+
 
 # IssueListCell 생성시 Swipe 동작 설정
 
@@ -127,7 +130,7 @@ extension UILabel {
     }
 ```
 
-​		Drag 이벤트의 경우 `scrollViewWillEndDragging` 을 통해 paging 동작을 커스텀하였다.
+		Drag 이벤트의 경우 `scrollViewWillEndDragging` 을 통해 paging 동작을 커스텀하였다.
 
 ```swift
     func scrollViewWillEndDragging(_ scrollView: UIScrollView, withVelocity velocity: CGPoint, targetContentOffset: UnsafeMutablePointer<CGPoint>) {
@@ -160,4 +163,3 @@ extension UILabel {
 
 
 <hr>
-
