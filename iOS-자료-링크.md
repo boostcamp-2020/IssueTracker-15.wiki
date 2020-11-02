@@ -189,7 +189,7 @@ extension UILabel {
 // ConditiionCellView로 통합해 공통 동작을 구현한다.
 class ConditionCellView: UITableViewCell {
     
-    private var choosen: Bool = false
+    private var checked: Bool = false
 
   // Xib 상에서 부모에 해당하는 클래스에도 UI를 연결할 수 있다!
     @IBOutlet weak var checkImage: UIImageView!
@@ -201,10 +201,10 @@ class ConditionCellView: UITableViewCell {
         static let colorUnChecked = UIColor.link
     }
   
-    func setChoosen(_ choose: Bool) {
-        choosen = choose
-        checkImage.image = choose ? Constant.imageChecked : Constant.imageUnchecked
-        checkImage.tintColor = choose ? Constant.colorChecked : Constant.colorUnChecked
+    func setCheck(_ check: Bool) {
+        checked = check
+        checkImage.image = checked ? Constant.imageChecked : Constant.imageUnchecked
+        checkImage.tintColor = checked ? Constant.colorChecked : Constant.colorUnChecked
     }
 }
 ```
