@@ -189,7 +189,7 @@ extension UILabel {
 // ConditiionCellView로 통합해 공통 동작을 구현한다.
 class ConditionCellView: UITableViewCell {
     
-    var choosen: Bool = false
+    private var choosen: Bool = false
 
   // Xib 상에서 부모에 해당하는 클래스에도 UI를 연결할 수 있다!
     @IBOutlet weak var checkImage: UIImageView!
