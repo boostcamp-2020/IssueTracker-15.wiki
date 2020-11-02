@@ -224,7 +224,6 @@ class LabelConditionCellView: ConditionCellView {
         labelBadge.setBackgroundColor(UIColor.cyan.cgColor)
         labelBadge.cornerRadiusRatio = 0.3
         labelBadge.setPadding(top: 5, left: 10, bottom: 5, right: 10)
-        layoutIfNeeded()
      }
     
 }
@@ -239,7 +238,6 @@ class UserConditionCellView: ConditionCellView {
         super.configure()
         // 임시
         userNameLabel.text = "SHIVVVPP"
-        layoutIfNeeded()
     }
     
     override func layoutSubviews() {
@@ -260,7 +258,6 @@ class MilestoneConditionCellView: ConditionCellView {
         // 임시
         milestoneLabel.text = "스프린트 2"
         dueDateLabel.text = "Due by November 5, 2020"
-        layoutIfNeeded()
     }
     
     override func layoutSubviews() {
