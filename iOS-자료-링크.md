@@ -2,7 +2,7 @@
 
 <hr>
 
-#  2020-11-02
+#  2020-11-01
 
 
 # UILabel의 Height에 따라 Font 크기 동적으로 변경시키기
@@ -163,3 +163,114 @@ extension UILabel {
 
 
 <hr>
+
+# 2020-11-02
+
+# Xib를 활용해 Custom View 상속
+
+## IssueFilterView 에서 들어가는 세부조건 테이블 뷰 구현
+
+<p align = "center">
+<img src = "https://user-images.githubusercontent.com/34773827/97924749-7ed9a680-1da3-11eb-9c0e-1d67e247f058.png" height="500px">
+<img src = "https://user-images.githubusercontent.com/34773827/97924811-9a44b180-1da3-11eb-9da3-42cb4878df03.png" height="500px">
+<img src = "https://user-images.githubusercontent.com/34773827/97924833-a3358300-1da3-11eb-88b1-040172a0a059.png" height="500px">
+</p>
+
+서로 비슷한 구조를 가지는 셀을 3가지 구현할 때
+
+처음에는 세 Cell 모두 각각 구현을 하였다.
+
+하지만 이후 리펙토링 하는 과정에서 상속 구조 상에서 Interface Builder를 연결 가능하다는 것을 알게 되었다.
+
+그래서 위 세가지 모두 가지고 있는 오른쪽 버튼에 대해 구현하는 `ConditionCellView` 를 `UITableViewCell` 을 상속하도록 구현하고
+
+```swift
+// 작성자 Cell, 레이블 Cell, 마일스톤 Cell 모두 오른쪽에 Check 이미지를 가지고 있으므로
+// ConditiionCellView로 통합해 공통 동작을 구현한다.
+class ConditionCellView: UITableViewCell {
+    
+    var choosen: Bool = false
+
+  // Xib 상에서 부모에 해당하는 클래스에도 UI를 연결할 수 있다!
+    @IBOutlet weak var checkImage: UIImageView!
+    
+    enum Constant {
+        static let imageChecked = UIImage(systemName: "x.circle.fill")
+        static let imageUnchecked = UIImage(systemName: "plus.circle")
+        static let colorChecked = UIColor.gray
+        static let colorUnChecked = UIColor.link
+    }
+  
+  	...
+  
+    func setChoosen(_ choose: Bool) {
+        choosen = choose
+        checkImage.image = choose ? Constant.imageChecked : Constant.imageUnchecked
+        checkImage.tintColor = choose ? Constant.colorChecked : Constant.colorUnChecked
+    }
+}
+```
+
+작성자(UserInfo), 레이블(Label), 마일스톤(Milestone) 각각은 자신의 뷰를 Configure 하는 코드만 구현하도록 했다.
+
+```swift
+class LabelConditionCellView: ConditionCellView {
+    
+    @IBOutlet weak var labelBadge: BadgeLabelView!
+    
+    // TODO: LabelViewModel
+     override func configure() {
+        super.configure()
+         // 임시
+        labelBadge.text = "Feature"
+        labelBadge.setBackgroundColor(UIColor.cyan.cgColor)
+        labelBadge.cornerRadiusRatio = 0.3
+        labelBadge.setPadding(top: 5, left: 10, bottom: 5, right: 10)
+        layoutIfNeeded()
+     }
+    
+}
+
+class UserConditionCellView: ConditionCellView {
+
+    @IBOutlet weak var userImageLabel: UIImageView!
+    @IBOutlet weak var userNameLabel: UILabel!
+    
+    // TODO: UserInfo
+    override func configure() {
+        super.configure()
+        // 임시
+        userNameLabel.text = "SHIVVVPP"
+        layoutIfNeeded()
+    }
+    
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        userNameLabel.autoResizeFontWithHeight()
+    }
+    
+}
+
+class MilestoneConditionCellView: ConditionCellView {
+
+    @IBOutlet weak var milestoneLabel: UILabel!
+    @IBOutlet weak var dueDateLabel: UILabel!
+    
+    // TODO: MilestoneViewModel
+    override func configure() {
+        super.configure()
+        // 임시
+        milestoneLabel.text = "스프린트 2"
+        dueDateLabel.text = "Due by November 5, 2020"
+        layoutIfNeeded()
+    }
+    
+    override func layoutSubviews() {
+        super.layoutSubviews()
+        milestoneLabel.autoResizeFontWithHeight()
+        dueDateLabel.autoResizeFontWithHeight()
+    }
+    
+}
+```
+
