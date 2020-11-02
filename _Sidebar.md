@@ -15,7 +15,8 @@
 
 ## 🏃 스프린트 계획회의  
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)  
-2주차  
+[2주차 - Web](https://github.com/boostcamp-2020/IssueTracker-15/wiki/Web---2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%EA%B3%84%ED%9A%8D-%ED%9A%8C%EC%9D%98)  
+2주차 - iOS  
 3주차  
 
 ## 📚 공부자료모음  
