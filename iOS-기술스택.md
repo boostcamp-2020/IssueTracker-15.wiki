@@ -14,5 +14,7 @@
 
 활용라이브러리
 
-- SwiftGen
 - SwiftLint
+
+2020-11-03 수정 
+- 활용라이브러리 SwiftGen 제거
