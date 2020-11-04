@@ -6,7 +6,7 @@
 | 일    |   월   | 화     | 수     |   목   | 금     |   토   |
 | ----- |:------:| ------ | ------ |:------:| ------ |:------:|
 |       |       | [27](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201027-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [28](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201028-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [29](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201029-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | [30](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201030-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC) | 31 |
-| 1 | [2](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201102-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [3](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201103-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [4]()  | [5]()  | [6]()  | 7  |
+| 1 | [2](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201102-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [3](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201103-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [4](https://github.com/boostcamp-2020/IssueTracker-15/wiki/20201104-%EB%8D%B0%EC%9D%BC%EB%A6%AC%EC%8A%A4%ED%81%AC%EB%9F%BC)  | [5]()  | [6]()  | 7  |
 | 8 | [9]()  | [10]() | [11]() | [12]() |        |        |
  
 ## 👨‍👨‍👧‍👧팀원  
