@@ -9,8 +9,10 @@
 
 [근우 공부 정리](https://www.notion.so/React-28da2b867f0a4f44848b2a4541e77444)
 
-### 진용 공부정리
+- 진용 공부정리
+
 [style-component](https://www.notion.so/styled-components-d88df7b7b938413fa85a75f0735e018f)
+
 [react-router](https://www.notion.so/Router-9bc1c2b6ef4643a5a0f5636fa80d27a9)
 
 ## 백엔드
