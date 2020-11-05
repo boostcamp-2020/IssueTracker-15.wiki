@@ -7,4 +7,6 @@
 
 [React A-Z](https://react.vlpt.us/)
 
+[근우 공부 정리](https://www.notion.so/React-28da2b867f0a4f44848b2a4541e77444)
+
 ## 백엔드
