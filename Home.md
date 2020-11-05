@@ -15,3 +15,6 @@
 - [J092 박진용](https://github.com/namda-on)  
 - [S011 김신우](https://github.com/SHIVVVPP)  
 - [S035 유시형](https://github.com/sihyungyou)  
+
+### 기술 세미나 준비 자료
+[우리가 이해한 리액트 랜더링](https://github.com/boostcamp-2020/IssueTracker-15/wiki/%EA%B8%B0%EC%88%A0-%EC%84%B8%EB%AF%B8%EB%82%98-%EC%A4%80%EB%B9%84-%EC%9E%90%EB%A3%8C)
