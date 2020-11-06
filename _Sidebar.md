@@ -25,7 +25,7 @@
 
 ## 🧶 피어세션  
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/week01-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98)  
-2주차  
+[2주차-iOS](https://github.com/boostcamp-2020/IssueTracker-15/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---iOS)  
 3주차  
 
 ## 💭 팀 회고  
