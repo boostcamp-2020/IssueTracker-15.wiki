@@ -28,7 +28,7 @@
 [2주차-iOS](https://github.com/boostcamp-2020/IssueTracker-15/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---iOS)  
 [2주차-web](https://github.com/boostcamp-2020/IssueTracker-15/wiki/2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98-Web)  
 [3주차-iOS](https://github.com/boostcamp-2020/IssueTracker-15/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---iOS)  
-3주차-web    
+[3주차-web](https://github.com/boostcamp-2020/IssueTracker-15/wiki/3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4%EC%84%B8%EC%85%98---Web)    
 
 ## 💭 팀 회고  
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)  
