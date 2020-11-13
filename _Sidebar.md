@@ -33,4 +33,4 @@
 ## 💭 팀 회고  
 [1주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)  
 [2주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/2%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0)  
-3주차
+[3주차](https://github.com/boostcamp-2020/IssueTracker-15/wiki/3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
